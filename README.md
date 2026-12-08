@@ -25,7 +25,7 @@ FreeyNote was called Freenote in versions 0.3 to 0.5, and Podium before that.
 | Fedora 40+ | `freeynote-0.9.4-1.noarch.rpm` | `sudo dnf install ./freeynote-0.9.4-1.noarch.rpm` |
 | Arch Linux (and Manjaro, EndeavourOS) | `freeynote-0.9.4-1-any.pkg.tar.zst` | `sudo pacman -U freeynote-0.9.4-1-any.pkg.tar.zst` |
 | Windows 10/11 (64-bit) | `FreeyNote-0.9.4-Setup-x64.exe` | run the installer (or unzip the portable `.zip`) |
-| macOS 11+ | `FreeyNote-0.9.4-macOS-AppleSilicon.dmg` / `-Intel.dmg` | open it and drag FreeyNote to Applications |
+| macOS 11+ | `FreeyNote-0.9.4-macOS-AppleSilicon.dmg` | open it and drag FreeyNote to Applications |
 | Any other Linux, or from source | `freeynote-0.9.4.tar.xz` | install the dependencies, then `python3 -m freeynote` (see *Run from source*) |
 
 Details for each system are in the sections [Run from source](#run-from-source), [Fedora](#fedora),
@@ -259,8 +259,7 @@ tarball as for Arch) in `~/rpmbuild/SOURCES` and run `rpmbuild -ba packaging/fed
 
 ## macOS
 
-**Disk image (no other software needed):** open `FreeyNote-0.9.4-macOS-AppleSilicon.dmg` (M1/M2/M3/M4 Macs)
-or `FreeyNote-0.9.4-macOS-Intel.dmg` (Intel Macs), drag FreeyNote to Applications and start it.  macOS 11
+**Disk image (no other software needed):** open `FreeyNote-0.9.4-macOS-AppleSilicon.dmg` (M1/M2/M3/M4 Macs), drag FreeyNote to Applications and start it.  macOS 11
 or newer.  The app carries its own Python 3.12, GTK 4, libadwaita, PyGObject, librsvg, matplotlib and the
 Inter typeface.  The same app also comes as a `.zip`.
 
