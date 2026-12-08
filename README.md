@@ -1,15 +1,3 @@
-# FreeyNote website
-
-This folder contains a static website for FreeyNote, built with plain HTML, CSS and a small amount of JavaScript. The packages and source codes of FreeyNote is available in "download".
-
-## Website Files
-
-- `index.html` — page content and structure
-- `style.css` — layout, typography, colours and responsive styling
-- `script.js` — mobile navigation and automatic copyright year
-- `assets/icon.png` — supplied FreeyNote icon
-- `assets/screenshots/` — supplied application screenshots
-
 # FreeyNote
 
 A free, native presentation app inspired by Keynote, made with physicists in mind. Built with Python, GTK 4 and
