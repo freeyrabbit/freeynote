@@ -3,7 +3,6 @@
 A free, native presentation app inspired by Keynote, made with physicists in mind. Built with Python, GTK 4 and
 libadwaita, for Linux (Debian, Ubuntu, Fedora, Arch), Windows and macOS.
 
-FreeyNote was called Freenote in versions 0.3 to 0.5, and Podium before that.
 
 ## Install
 
